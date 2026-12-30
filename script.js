@@ -33,3 +33,9 @@ document.getElementById("greet-form").addEventListener("submit", (e) => {
   const name = document.getElementById("greet-name").value.trim() || "friend";
   document.getElementById("greet-output").textContent = greet(name);
 });
+
+// Scroll reveal
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll(".reveal").forEach((el) => obs.observe(el));

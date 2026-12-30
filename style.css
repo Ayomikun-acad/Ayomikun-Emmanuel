@@ -146,3 +146,32 @@ footer{border-top:2px solid var(--ink);padding:1.6rem clamp(1rem,4vw,2.5rem);
   .hero{padding-top:3rem}
   .panel{top:76px}
 }
+
+/* ── spice ── */
+.name{background:linear-gradient(120deg,#14202E 20%,#0077B6 45%,#00A8E8 55%,#14202E 80%);
+  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.doodle{position:absolute;font-family:'Caveat',cursive;font-weight:700;color:rgba(0,119,182,.28);
+  font-size:3rem;pointer-events:none;animation:float 7s ease-in-out infinite}
+.d1{top:70px;left:6%}.d2{top:150px;right:8%;animation-delay:1.2s;color:rgba(255,143,178,.5)}
+.d3{bottom:120px;left:10%;animation-delay:2s;color:rgba(255,166,35,.55)}
+.d4{bottom:200px;right:5%;animation-delay:.6s}.d5{top:46%;left:2%;animation-delay:1.7s;color:rgba(34,197,94,.4)}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(5deg)}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+.panel{transition:transform .25s ease}
+.panel:hover{transform:rotate(-.4deg) scale(1.012)}
+.chip:nth-child(3n){transform:rotate(-1deg)} .chip:nth-child(4n){transform:rotate(1deg)}
+.chip:hover{transform:translate(2px,2px) rotate(0)}
+.polaroid{transition:transform .3s ease}
+.polaroid:hover{transform:rotate(-1deg) scale(1.05)}
+.sticky{transition:transform .3s ease}
+.sticky:hover{transform:rotate(0) scale(1.06)}
+.badge.ended{background:#64748B}
+.ledger .row{transition:background .2s}
+.ledger .row:hover{background:rgba(255,198,26,.14)}
+.contact-panel{transition:transform .3s ease}
+.contact-panel:hover{transform:rotate(0)}
+::selection{background:var(--gold);color:var(--ink)}
+@media(max-width:1100px){.doodle{display:none}}
