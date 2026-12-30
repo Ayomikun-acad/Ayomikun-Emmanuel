@@ -1,14 +1,14 @@
 # ∑ Mikun
 
 The personal website of **Ayomikun Emmanuel** — Electrical & Electronics
-Engineering student at Obafemi Awolowo University, student developer, and
-cybersecurity learner from Ikorodu, Lagos, Nigeria.
+Engineering student at Obafemi Awolowo University , student developer from
+student developer from Nigeria.
 
 Live at **https://ayomikun-acad.github.io/Mikun/**
 
 ## What's here
 
-- **About** — circuits, code, cybersecurity, hackathons, and football
+- **About** — circuits, code, hackathons, and football
 - **Projects** — including [AyoNuel Technologies](https://ayomikun-acad.github.io/AyoNuel/),
   my engineering brand, and [Manuel](https://github.com/Ayomikun-acad/Manuel),
   a Happy New Year 2027 greeting in mathematical symbols
