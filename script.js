@@ -1,4 +1,4 @@
-// Mikun — say it with symbols.
+// Ayomikun Emmanuel — say it with symbols.
 // A natural greeting, with mathematical wishes woven in.
 
 const WISHES = [
@@ -28,7 +28,7 @@ function greet(name) {
     ...WISHES.map(([s, w]) => `   ${s}  ${w}.`), "",
     "   Take care, and keep going. You're doing better",
     "   than you think. ✨", "",
-    "   — Olugbodi Ayomikun Emmanuel (Mikun)", "", border,
+    "   — Olugbodi Ayomikun Emmanuel ", "", border,
   ].join("\n");
 }
 
