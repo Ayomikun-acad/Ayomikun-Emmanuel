@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>2026 Archive — Olugbodi Ayomikun Emmanuel</title>
+<meta name="description" content="My 2026, archived: a year of quiet studying, then three days in December that changed everything." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>∑</text></svg>" />
+<style>
+.timeline{position:relative;margin:40px 0;padding-left:34px}
+.timeline::before{content:'';position:absolute;left:10px;top:6px;bottom:6px;width:3px;background:repeating-linear-gradient(var(--ink) 0 8px,transparent 8px 16px)}
+.moment{position:relative;margin-bottom:34px;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:22px;box-shadow:6px 6px 0 var(--ink)}
+.moment::before{content:'';position:absolute;left:-33px;top:26px;width:17px;height:17px;border-radius:50%;background:var(--gold);border:3px solid var(--ink)}
+.moment:nth-child(odd){transform:rotate(-.4deg)} .moment:nth-child(even){transform:rotate(.4deg)}
+.moment h3{margin:4px 0 8px;font-size:1.35rem}
+.moment .when{font-family:'JetBrains Mono',monospace;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.moment a{font-weight:700}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}
+.filters button{font:inherit;font-weight:700;padding:8px 16px;border:2px solid var(--ink);border-radius:999px;background:#fff;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.filters button.on{background:var(--gold)}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">⚡ AYOMIKUN EMMANUEL</a>
+  <nav>
+    <a href="index.html#about">☆ About</a>
+    <a href="index.html#work">◆ Work</a>
+    <a href="archive.html">▤ 2026 Archive</a>
+  </nav>
+  <div class="head-actions">
+    <a class="social gh" href="https://github.com/Ayomikun-acad" aria-label="GitHub">GH</a>
+    <a class="btn small gold" href="index.html#contact">Contact</a>
+  </div>
+</header>
+
+<main>
+<section class="section">
+  <p class="hand kicker">the year, honestly</p>
+  <h2>2026, Through My Eyes</h2>
+  <p class="bio">Most of my 2026 was quiet: lectures at Obafemi Awolowo University,
+  Electrical &amp; Electronics Engineering, applications, communities, learning in
+  the background. Then December arrived, and in three days I shipped more public
+  work than in the eleven months before it. This is the archive — no inflation,
+  just the receipts.</p>
+
+  <div class="filters" id="filters">
+    <button data-f="all" class="on">Everything</button>
+    <button data-f="build">🔨 Builds</button>
+    <button data-f="life">🌱 Life &amp; study</button>
+  </div>
+
+  <div class="timeline" id="timeline">
+    <article class="moment" data-kind="life">
+      <p class="when">2026 · Ile-Ife</p>
+      <h3>Part 2, EEE at OAU 🎓</h3>
+      <p>The foundation year. Circuits, signals, and the slow realisation that a
+      degree alone is a base, not a map. I joined developer and hackathon
+      communities, kept applying for scholarships, and watched other students
+      build in public while I built in private.</p>
+    </article>
+
+    <article class="moment" data-kind="life">
+      <p class="when">2026 · The quiet months</p>
+      <h3>Learning without an audience 📚</h3>
+      <p>Python, web basics, electronics. No launches, no posts — just reps.
+      Looking back, this was the compounding phase. Nothing to show, everything
+      being loaded.</p>
+    </article>
+
+    <article class="moment" data-kind="build">
+      <p class="when">28 Dec 2026</p>
+      <h3>Manuel ∑ — first public commit</h3>
+      <p>A Happy New Year greeting written entirely in mathematical symbols:
+      blessings add up (∑), successes multiply (∏), joy integrates (∫),
+      and 2027 = 45² + 2. Small, joyful, and — importantly — <em>published</em>.
+      The year I stopped building only for myself.</p>
+      <p><a href="https://github.com/Ayomikun-acad/Manuel">Code on GitHub ↗</a></p>
+    </article>
+
+    <article class="moment" data-kind="build">
+      <p class="when">30 Dec 2026 · Morning</p>
+      <h3>AyoNuel Technologies goes live ⚡</h3>
+      <p>The name I always wanted for my website became a real company site:
+      power electronics, embedded systems, circuit design. My own code,
+      merged, polished, and shipped with my photo and real contact routes.</p>
+      <p><a href="https://ayomikun-acad.github.io/AyoNuel/">Live site ↗</a> ·
+      <a href="https://github.com/Ayomikun-acad/AyoNuel">Code ↗</a></p>
+    </article>
+
+    <article class="moment" data-kind="build">
+      <p class="when">30 Dec 2026 · Midday</p>
+      <h3>This portfolio, rebuilt three times in a day 📓</h3>
+      <p>Minimalist, then "too plain — add spice." The result is this engineering
+      lab notebook: graph paper, sticky notes, stacking project panels, and a
+      greeting generator that says it with symbols. Clean, but with a pulse.</p>
+      <p><a href="https://ayomikun-emmanuel.vercel.app">Live site ↗</a> ·
+      <a href="https://github.com/Ayomikun-acad/Ayomikun-Emmanuel">Code ↗</a></p>
+    </article>
+
+    <article class="moment" data-kind="life">
+      <p class="when">30 Dec 2026 · Afternoon</p>
+      <h3>The question that changed the year 🧭</h3>
+      <p>I asked: what problem do most teenagers face that I could actually solve?
+      The answer wasn't phone addiction or money. It was directionlessness —
+      unlimited information, zero map. Secondary students choosing subjects
+      blind. Fresh undergraduates handed courses they never picked. Graduates
+      with certificates and no next step.</p>
+    </article>
+
+    <article class="moment" data-kind="build">
+      <p class="when">30 Dec 2026 · Evening</p>
+      <h3>Waynext ships — and strangers say it's nice 🚀</h3>
+      <p>By evening, Waynext was live: three doors (secondary, university,
+      graduate), six honest questions, one personal direction map. I showed
+      coursemates. They said it's nice. First product, first feedback, same day.
+      2026 ended with a beginning.</p>
+      <p><a href="https://waynext-ng.vercel.app">Live site ↗</a> ·
+      <a href="https://github.com/Ayomikun-acad/Waynext">Code ↗</a></p>
+    </article>
+  </div>
+
+  <p class="bio">∑ May your 2027 add up. ∏ May your wins multiply.
+  ∫ May your joy integrate over every day. — Olugbodi Ayomikun Emmanuel</p>
+</section>
+</main>
+
+<footer>
+  <p>© 2027 Olugbodi Ayomikun Emmanuel · <a href="index.html">Back to portfolio</a></p>
+</footer>
+
+<script>
+document.getElementById('filters').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll('.moment').forEach(m=>{
+    m.classList.toggle('hidden', f!=='all' && m.dataset.kind!==f);
+  });
+});
+</script>
+</body>
+</html>
