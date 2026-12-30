@@ -1,30 +1,34 @@
-// Mikun — the Manuel greeting, interactive edition.
-// 2027 is derived, never declared: 45² + 2.
+// Mikun — say it with symbols.
+// A natural greeting, with mathematical wishes woven in.
 
 const WISHES = [
-  ["∑", "May your blessings add up, term by term."],
-  ["∏", "May your successes multiply beyond expectation."],
-  ["∫", "May joy be integrated into every single day."],
-  ["√", "May every problem reveal its root solution."],
-  ["Δ", "May every change move you in a positive direction."],
-  ["θ", "May you always find the right angle on life."],
-  ["λ", "May your wavelength attract good people and great ideas."],
-  ["π", "May your happiness be irrationally abundant..."],
-  ["∞", "...and may it last infinitely."],
+  ["∑", "may good things add up for you, term by term"],
+  ["∏", "may your efforts multiply"],
+  ["∫", "may peace be part of every day, not just the good ones"],
+  ["√", "may every problem show you its root"],
+  ["Δ", "may change always move you forward"],
+  ["θ", "may you find the right angle on whatever you're facing"],
+  ["λ", "may your wavelength attract good people"],
+  ["π", "may your joy be a little irrational"],
+  ["∞", "and may the good parts last"],
+];
+
+const OPENERS = [
+  "Hello", "Hey", "Hi there", "Warm greetings", "Good to see you",
 ];
 
 function greet(name) {
-  const year = 45 ** 2 + 2;
+  const opener = OPENERS[name.length % OPENERS.length];
   const border = "∑ ∏ ∫ √ Δ θ λ π ∞ ".repeat(3).trim();
   return [
     border, "",
-    `        ✨  HAPPY NEW YEAR ${year}, ${name}!  ✨`, "",
-    "   lim  (worries)  →  0", `   t→${year}`, "",
-    "   lim  (joy + success + good health)  →  ∞", `   t→${year}`, "",
-    ...WISHES.map(([s, w]) => `   ${s}  ${w}`), "",
-    `   ${year} = 45² + 2, and π ≈ ${Math.PI.toFixed(5)} —`,
-    "   may your year be well-rounded, too. 🎉", "",
-    "   With love, from Mikun", "   (Ayomikun Emmanuel)", "", border,
+    `   ${opener}, ${name}! 👋`, "",
+    "   Just wanted to say hello — and wish you well,",
+    "   the mathematical way:", "",
+    ...WISHES.map(([s, w]) => `   ${s}  ${w}.`), "",
+    "   Take care, and keep going. You're doing better",
+    "   than you think. ✨", "",
+    "   — Olugbodi Ayomikun Emmanuel (Mikun)", "", border,
   ].join("\n");
 }
 
