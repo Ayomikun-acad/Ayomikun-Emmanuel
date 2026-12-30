@@ -1,7 +1,7 @@
 # ∑ Mikun
 
 The personal website of **Ayomikun Emmanuel** — Electrical & Electronics
-Engineering student at Obafemi Awolowo University , student developer from
+Engineering student at Obafemi Awolowo University (2025–2031),
 student developer from Nigeria.
 
 Live at **https://ayomikun-acad.github.io/Mikun/**
