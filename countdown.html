@@ -78,6 +78,7 @@ function tick(){
   document.getElementById('s').textContent=pad(s);
 }
 setInterval(tick,250);tick();
+if(new URLSearchParams(location.search).has('preview')){celebrated=true;celebrate();}
 
 function celebrate(){
   document.getElementById('counting').style.display='none';
