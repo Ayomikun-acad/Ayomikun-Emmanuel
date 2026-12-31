@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>∑ Countdown to 2027 — Olugbodi Ayomikun Emmanuel</title>
+<meta name="description" content="A mathematical countdown to 2027: 2027 = 45² + 2. Blessings add up, successes multiply, joy integrates." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>∑</text></svg>" />
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Space Grotesk',sans-serif;background:#0B1E3D;color:#F0F4F8;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden}
+.symbols{position:fixed;inset:0;pointer-events:none;opacity:.14;font-size:2rem}
+.symbols span{position:absolute;animation:float 9s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-26px) rotate(5deg)}}
+.hand{font-family:'Caveat',cursive;color:#F5A623;font-size:1.6rem}
+h1{font-size:clamp(2.2rem,7vw,4.5rem);line-height:1.05;margin:8px 0}
+h1 .year{color:#00FFB0}
+.equation{font-family:'JetBrains Mono',monospace;color:#00C2FF;margin-bottom:34px;font-size:clamp(.95rem,3vw,1.2rem)}
+.clock{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.unit{background:rgba(255,255,255,.06);border:2px solid #00C2FF;border-radius:16px;padding:18px 10px;min-width:104px;box-shadow:6px 6px 0 rgba(0,194,255,.35)}
+.unit b{display:block;font-size:clamp(2.2rem,8vw,3.6rem);font-variant-numeric:tabular-nums}
+.unit small{font-family:'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#9FB3C8}
+.unit .sym{color:#F5A623;font-size:1.2rem}
+.wish{margin-top:36px;max-width:56ch;color:#D7E3F0;line-height:1.7}
+.wish b{color:#00FFB0}
+footer{margin-top:40px;font-family:'JetBrains Mono',monospace;font-size:.85rem;color:#9FB3C8}
+footer a{color:#00C2FF}
+#celebrate{display:none}
+#celebrate h1{color:#F5A623}
+canvas{position:fixed;inset:0;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="symbols" id="symbols"></div>
+<main id="counting">
+  <p class="hand">the limit as time approaches midnight…</p>
+  <h1>Countdown to <span class="year">2027</span></h1>
+  <p class="equation">lim<sub>t→2027</sub> 2026 = 2027 = 45² + 2</p>
+  <div class="clock">
+    <div class="unit"><span class="sym">Δ</span><b id="d">–</b><small>days</small></div>
+    <div class="unit"><span class="sym">θ</span><b id="h">–</b><small>hours</small></div>
+    <div class="unit"><span class="sym">λ</span><b id="m">–</b><small>minutes</small></div>
+    <div class="unit"><span class="sym">π</span><b id="s">–</b><small>seconds</small></div>
+  </div>
+  <p class="wish">When the counter hits <b>0</b>: may your blessings <b>∑ add up</b>,
+  your successes <b>∏ multiply</b>, your joy <b>∫ integrate</b> over every day,
+  your worries <b>√ shrink to their root</b>, and your happiness approach <b>∞</b>.</p>
+</main>
+<main id="celebrate">
+  <p class="hand">the limit has been reached 🎉</p>
+  <h1>Happy New Year 2027!</h1>
+  <p class="equation">2027 = 45² + 2 · ∑ ∏ ∫ √ Δ θ λ π ∞</p>
+  <p class="wish">May your blessings <b>∑ add up</b>, your successes <b>∏ multiply</b>,
+  and your joy <b>∫ integrate</b> over all 365 days. — Olugbodi Ayomikun Emmanuel</p>
+</main>
+<footer>∑ by <a href="index.html">Olugbodi Ayomikun Emmanuel</a> · Lagos time (WAT)</footer>
+<canvas id="confetti"></canvas>
+<script>
+// floating symbols
+const syms=['∑','∏','∫','√','Δ','θ','λ','π','∞','Ω','φ','÷'];
+const box=document.getElementById('symbols');
+syms.forEach((s,i)=>{const el=document.createElement('span');el.textContent=s;
+  el.style.left=(i*8.3%92)+'%';el.style.top=((i*37)%85)+'%';el.style.animationDelay=(i*.7)+'s';box.appendChild(el);});
+
+// target: 1 Jan 2027 00:00 Africa/Lagos = 31 Dec 2026 23:00 UTC
+const target=Date.UTC(2026,11,31,23,0,0);
+const pad=n=>String(n).padStart(2,'0');
+let celebrated=false;
+function tick(){
+  let diff=target-Date.now();
+  if(diff<=0){ if(!celebrated){celebrated=true;celebrate();} return; }
+  const d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24,m=Math.floor(diff/6e4)%60,s=Math.floor(diff/1e3)%60;
+  document.getElementById('d').textContent=pad(d);
+  document.getElementById('h').textContent=pad(h);
+  document.getElementById('m').textContent=pad(m);
+  document.getElementById('s').textContent=pad(s);
+}
+setInterval(tick,250);tick();
+
+function celebrate(){
+  document.getElementById('counting').style.display='none';
+  document.getElementById('celebrate').style.display='block';
+  const c=document.getElementById('confetti'),x=c.getContext('2d');
+  c.width=innerWidth;c.height=innerHeight;
+  const colors=['#00C2FF','#00FFB0','#F5A623','#FF6B9D','#F0F4F8'];
+  const parts=Array.from({length:220},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,
+    w:6+Math.random()*7,h:8+Math.random()*10,vy:2+Math.random()*3.5,vx:-1.5+Math.random()*3,
+    r:Math.random()*Math.PI,vr:-.1+Math.random()*.2,col:colors[Math.floor(Math.random()*colors.length)]}));
+  const t0=Date.now();
+  (function frame(){
+    x.clearRect(0,0,c.width,c.height);
+    parts.forEach(p=>{p.y+=p.vy;p.x+=p.vx;p.r+=p.vr;
+      x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.col;x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore();});
+    if(Date.now()-t0<12000)requestAnimationFrame(frame);else x.clearRect(0,0,c.width,c.height);
+  })();
+}
+</script>
+</body>
+</html>
