@@ -1,199 +1,326 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ayomikun Emmanuel — Olugbodi Ayomikun Emmanuel</title>
-<meta name="description" content="Olugbodi Ayomikun Emmanuel — Electrical & Electronics Engineering undergraduate at OAU. Lab notebook of circuits, code, and builds." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="style.css" />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>∑</text></svg>" />
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Olugbodi Ayomikun Emmanuel — Portfolio</title>
+<meta name="description" content="Olugbodi Ayomikun Emmanuel — Electrical &amp; Electronics Engineering undergraduate at OAU. Building Waynext. Open to electrical / embedded systems internships — Ife, Lagos, or remote."/>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png"/>
+<link rel="apple-touch-icon" href="favicon.png"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Olugbodi Ayomikun Emmanuel — Portfolio"/>
+<meta property="og:description" content="Electrical &amp; Electronics Engineering undergraduate at OAU. Building Waynext. Open to electrical / embedded systems internships — Ife, Lagos, or remote."/>
+<meta property="og:image" content="https://ayomikun-emmanuel.vercel.app/og-image.png"/>
+<meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Olugbodi Ayomikun Emmanuel — Electrical and Electronics Engineering, OAU. Building Waynext."/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Olugbodi Ayomikun Emmanuel — Portfolio"/>
+<meta name="twitter:description" content="Electrical &amp; Electronics Engineering undergraduate at OAU. Building Waynext. Open to electrical / embedded systems internships — Ife, Lagos, or remote."/>
+<meta name="twitter:image" content="https://ayomikun-emmanuel.vercel.app/og-image.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:#050607;color:#f2f4f5;font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+ radial-gradient(900px 600px at 50% 18%,rgba(0,194,255,.10),transparent 60%),
+ radial-gradient(700px 500px at 85% 90%,rgba(245,166,35,.06),transparent 60%),
+ linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px),#050607;
+ background-size:auto,auto,72px 72px,72px 72px,auto}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(0,0,0,.75))}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:14px;z-index:10;display:flex;justify-content:center;padding:0 14px}
+nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;background:rgba(16,18,20,.72);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.09);border-radius:999px;padding:6px}
+nav a{padding:8px 16px;border-radius:999px;color:#aeb6ba;font-size:14px;font-weight:500}
+nav a.active{background:#22262a;color:#fff;border:1px solid rgba(255,255,255,.14)}
+nav a:hover{color:#fff}
+main{max-width:1120px;margin:0 auto;padding:0 20px 40px}
+.hero{min-height:92svh;display:flex;flex-direction:column;justify-content:center;padding:56px 0 28px;position:relative}
+.symbols{position:absolute;inset:0;pointer-events:none;color:rgba(255,255,255,.13);font-family:"JetBrains Mono",monospace}
+.symbols span{position:absolute}.symbols span:nth-child(1){top:8%;left:2%}.symbols span:nth-child(2){top:16%;right:4%;color:rgba(0,194,255,.35)}
+.symbols span:nth-child(3){bottom:18%;left:4%}.symbols span:nth-child(4){bottom:10%;right:8%;color:rgba(245,166,35,.4)}
+.folder-wrap{position:relative;margin-top:18px}
+.folder-tab{width:46%;height:44px;margin-left:auto;background:linear-gradient(180deg,#1b1f23,#121518);border:1px solid rgba(255,255,255,.12);border-bottom:0;border-radius:18px 26px 0 0;position:relative}
+.folder-tab::after{content:"△";position:absolute;right:20px;top:10px;color:#8b949a;font-size:13px}
+.folder{background:linear-gradient(160deg,rgba(38,43,48,.92),rgba(13,15,17,.96) 55%);border:1px solid rgba(255,255,255,.13);border-radius:22px 6px 22px 22px;padding:clamp(28px,6vw,64px);box-shadow:0 40px 90px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.12);position:relative;overflow:hidden}
+.folder::before{content:"";position:absolute;inset:0;background:
+ linear-gradient(90deg,transparent 62%,rgba(0,194,255,.35) 62%,rgba(0,194,255,.35) calc(62% + 1px),transparent calc(62% + 1px)),
+ linear-gradient(transparent 34%,rgba(0,194,255,.22) 34%,rgba(0,194,255,.22) calc(34% + 1px),transparent calc(34% + 1px));opacity:.5;pointer-events:none}
+.node{position:absolute;width:9px;height:9px;border-radius:50%;background:#00ffb0;box-shadow:0 0 14px #00ffb0}
+.role{font-size:clamp(13px,2.4vw,17px);color:#c7ced2;letter-spacing:.01em;position:relative}
+.role b{color:#00c2ff;font-weight:600}
+h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(58px,13vw,148px);line-height:.95;letter-spacing:-.045em;font-weight:700;position:relative;margin:10px 0 18px}
+.hero-sub{max-width:620px;color:#b9c1c6;font-size:clamp(16px,2.6vw,19px);line-height:1.6;position:relative}
+.hero-sub strong{color:#fff}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;position:relative}
+.btn{padding:13px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.18);font-weight:600;font-size:15px;background:rgba(255,255,255,.04)}
+.btn.primary{background:#f2f4f5;color:#07090a;border-color:#f2f4f5}
+.btn.signal{background:rgba(0,194,255,.12);border-color:rgba(0,194,255,.45);color:#aee7ff}
+.hero-meta{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:34px;color:#98a2a8;font-size:13px;letter-spacing:.06em;text-transform:uppercase;position:relative}
+.hero-meta .name{color:#e8ecee;font-weight:600}.hero-meta .year{font-family:"JetBrains Mono",monospace}
+.status{display:inline-flex;align-items:center;gap:8px}.dot{width:8px;height:8px;border-radius:50%;background:#00ffb0;box-shadow:0 0 10px #00ffb0}
+section{padding:72px 0 8px}
+.kicker{font-family:"JetBrains Mono",monospace;color:#00c2ff;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(34px,6vw,56px);letter-spacing:-.03em;margin:10px 0 26px}
+.about-grid{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:center}
+.polaroid{background:#101315;border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px 12px 16px;transform:rotate(-2deg);box-shadow:0 24px 50px rgba(0,0,0,.5)}
+.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}
+.polaroid figcaption{color:#aeb6ba;font-size:13px;text-align:center;margin-top:12px;font-family:"JetBrains Mono",monospace}
+.bio{color:#c2c9cd;font-size:17px;line-height:1.75;margin-bottom:16px}.bio strong{color:#fff}
+.ledger{margin-top:22px;border-top:1px solid rgba(255,255,255,.1)}
+.row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:16px 2px;border-bottom:1px solid rgba(255,255,255,.1)}
+.row small{display:block;color:#8f999f;margin-top:4px}
+.badge{font-family:"JetBrains Mono",monospace;font-size:12px;color:#ffd28a;border:1px solid rgba(245,166,35,.4);padding:6px 10px;border-radius:999px;height:fit-content}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.035);padding:11px 16px;border-radius:999px;color:#d7dde0;font-size:14px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:linear-gradient(160deg,rgba(34,39,44,.9),rgba(12,14,16,.95));border:1px solid rgba(255,255,255,.11);border-radius:20px;padding:28px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:28px;width:74px;height:5px;border-radius:0 0 8px 8px;background:#00c2ff}
+.card:nth-child(2)::before{background:#f5a623}.card:nth-child(3)::before{background:#00ffb0}.card:nth-child(4)::before{background:#7ee787}
+.num{font-family:"JetBrains Mono",monospace;color:#8f999f;font-size:12px;letter-spacing:.14em}
+.card h3{font-family:"Space Grotesk",sans-serif;font-size:30px;margin:12px 0 10px;letter-spacing:-.02em}
+.card p{color:#b7bfc4;line-height:1.65;font-size:15px}
+.tags{font-family:"JetBrains Mono",monospace;font-size:12px;color:#7f8a90;margin:16px 0 20px}
+.card a.link{font-weight:600;color:#aee7ff}
+.greet,.contact{background:linear-gradient(160deg,rgba(34,39,44,.9),rgba(12,14,16,.96));border:1px solid rgba(255,255,255,.11);border-radius:22px;padding:clamp(26px,5vw,44px)}
+.greet p,.contact p{color:#b7bfc4;line-height:1.7;max-width:640px}
+form{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+input{flex:1;min-width:220px;background:#080a0b;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:14px 20px;color:#fff;font-size:16px}
+button{cursor:pointer}
+pre{white-space:pre-wrap;color:#d9f6ff;font-family:"JetBrains Mono",monospace;font-size:14px;line-height:1.7;margin-top:20px}
+.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+footer{max-width:1120px;margin:0 auto;padding:44px 20px 34px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#7f8a90;font-size:13px;border-top:1px solid rgba(255,255,255,.08)}
+@media(max-width:720px){main{padding:0 16px 30px}nav a{padding:6px 8px;font-size:11px}.hero{min-height:auto;padding-top:42px}.folder{border-radius:18px;padding:30px 22px}.about-grid,.projects{grid-template-columns:1fr}.polaroid{max-width:300px}section{padding-top:54px}.hero-meta{font-size:11px}}
+
+/* ===== spice & animation v2 ===== */
+@property --sweep{syntax:'<angle>';initial-value:0deg;inherits:false}
+body::before{animation:gridDrift 28s linear infinite}
+@keyframes gridDrift{to{background-position:0 0,0 0,72px 72px,72px 72px,0 0}}
+.glow-sweep{position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:conic-gradient(from var(--sweep) at 50% 30%,transparent 0deg,rgba(0,194,255,.07) 40deg,transparent 90deg,rgba(245,166,35,.05) 200deg,transparent 260deg);animation:sweepSpin 18s linear infinite}
+@keyframes sweepSpin{to{--sweep:360deg}}
+nav a{transition:color .25s,background .25s,transform .25s}
+nav a:hover{transform:translateY(-1px);background:rgba(255,255,255,.06)}
+nav a.active{box-shadow:0 0 0 1px rgba(0,194,255,.25),0 6px 18px rgba(0,0,0,.35)}
+.symbols span{animation:floatSym 7s ease-in-out infinite;font-size:clamp(20px,3vw,34px)}
+.symbols span:nth-child(2){animation-duration:9s;animation-delay:-2s}
+.symbols span:nth-child(3){animation-duration:8s;animation-delay:-4s}
+.symbols span:nth-child(4){animation-duration:10s;animation-delay:-1s}
+@keyframes floatSym{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-18px) rotate(6deg)}}
+.folder-wrap{animation:folderFloat 7s ease-in-out infinite;perspective:1200px}
+@keyframes folderFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.folder{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;transform-style:preserve-3d;will-change:transform}
+.folder::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.09) 48%,transparent 62%);transform:translateX(-120%);animation:folderShine 6.5s ease-in-out infinite}
+@keyframes folderShine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.pulse{position:absolute;width:7px;height:7px;border-radius:50%;background:#aee7ff;box-shadow:0 0 12px #00c2ff,0 0 26px rgba(0,194,255,.7);top:calc(34% - 3px);left:8%;animation:tracePulse 3.6s ease-in-out infinite;pointer-events:none}
+@keyframes tracePulse{0%{left:8%;opacity:0}12%{opacity:1}72%{left:calc(62% - 3px);opacity:1}82%,100%{left:calc(62% - 3px);opacity:0;transform:scale(2.2)}}
+.node{animation:nodeBreathe 2.4s ease-in-out infinite}
+@keyframes nodeBreathe{0%,100%{box-shadow:0 0 8px #00ffb0,0 0 0 0 rgba(0,255,176,.45)}50%{box-shadow:0 0 22px #00ffb0,0 0 0 12px rgba(0,255,176,0)}}
+.dot{animation:nodeBreathe 2.4s ease-in-out infinite}
+h1{background:linear-gradient(100deg,#fff 35%,#aee7ff 48%,#fff 55%,#ffd28a 68%,#fff 80%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:titleShine 7s ease-in-out infinite}
+@keyframes titleShine{0%,100%{background-position:110% 0}50%{background-position:-10% 0}}
+.btn{transition:transform .25s,box-shadow .25s,background .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.45)}
+.btn.primary:hover{box-shadow:0 12px 32px rgba(255,255,255,.16)}
+.btn.signal:hover{border-color:#00c2ff;box-shadow:0 12px 32px rgba(0,194,255,.25)}
+.btn:active{transform:translateY(0) scale(.98)}
+.marquee{margin-top:34px;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;width:max-content;animation:marqueeScroll 30s linear infinite;padding:14px 0;font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:.16em;color:#8f999f;white-space:nowrap}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track b{color:#00c2ff;font-weight:600}.marquee-track i{color:#f5a623;font-style:normal}
+@keyframes marqueeScroll{to{transform:translateX(-50%)}}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+.card{transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s}
+.card:hover{transform:translateY(-8px);border-color:rgba(0,194,255,.55);box-shadow:0 26px 54px rgba(0,0,0,.55),0 0 0 1px rgba(0,194,255,.18),0 18px 44px rgba(0,194,255,.10)}
+.card:nth-child(2):hover{border-color:rgba(245,166,35,.6);box-shadow:0 26px 54px rgba(0,0,0,.55),0 18px 44px rgba(245,166,35,.10)}
+.card:nth-child(3):hover{border-color:rgba(0,255,176,.55);box-shadow:0 26px 54px rgba(0,0,0,.55),0 18px 44px rgba(0,255,176,.10)}
+.card:nth-child(4):hover{border-color:rgba(126,231,135,.6);box-shadow:0 26px 54px rgba(0,0,0,.55),0 18px 44px rgba(126,231,135,.10)}
+.card a.link{display:inline-block;transition:transform .25s,color .25s}
+.card a.link:hover{transform:translateX(4px);color:#fff}
+.chip{transition:transform .25s,border-color .25s,color .25s}
+.chip:hover{transform:translateY(-3px) rotate(-1deg);border-color:rgba(0,194,255,.55);color:#fff}
+.polaroid{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.polaroid:hover{transform:rotate(0) scale(1.025)}
+@media(hover:none){.folder-wrap{animation-duration:9s}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+ .reveal{opacity:1;transform:none}.glow-sweep,.pulse{display:none}
+}
+
+/* ===== hero photo v3 ===== */
+.folder-inner{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(220px,.72fr);gap:clamp(24px,4vw,48px);align-items:center;position:relative;z-index:1}
+.hero-photo{position:relative;justify-self:end;width:min(300px,100%);transform:rotate(2deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.hero-photo:hover{transform:rotate(0) scale(1.02)}
+.hero-photo::before{content:"";position:absolute;inset:-10px;border:1px solid rgba(0,194,255,.35);border-radius:22px;transform:rotate(-2deg);pointer-events:none}
+.hero-photo::after{content:"∑";position:absolute;top:-18px;left:-14px;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#0b0e10;border:1px solid rgba(245,166,35,.55);color:#ffd28a;font-family:"JetBrains Mono",monospace;font-size:18px;box-shadow:0 10px 24px rgba(0,0,0,.5);z-index:2}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;display:block;border-radius:18px;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 6px rgba(255,255,255,.03)}
+.hero-photo figcaption{position:absolute;left:12px;right:12px;bottom:12px;padding:10px 14px;border-radius:12px;background:rgba(5,7,8,.72);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);font-size:12px;line-height:1.45;color:#d7dde0}
+.hero-photo figcaption b{display:block;color:#fff;font-size:13px}
+.hero-photo figcaption span{color:#aee7ff;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:860px){
+ .folder-inner{grid-template-columns:1fr;gap:26px}
+ .hero-photo{justify-self:end;width:min(250px,72vw);margin-top:2px}
+ h1{font-size:clamp(54px,16vw,84px)}
+}
+
+/* ===== employer fixes v5 ===== */
+.portfolio-label{display:inline-flex;align-items:center;gap:10px;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#ffd28a;border:1px solid rgba(245,166,35,.4);border-radius:999px;padding:7px 14px;margin-bottom:18px;position:relative;background:rgba(245,166,35,.06)}
+h1{font-size:clamp(42px,7.2vw,88px);line-height:1.02;letter-spacing:-.035em}
+h1 .surname{display:block}
+@media(max-width:860px){h1{font-size:clamp(40px,11.5vw,62px)}}
+.proof-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}
+.proof{background:linear-gradient(160deg,rgba(34,39,44,.85),rgba(12,14,16,.92));border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:16px 16px 14px;transition:transform .3s,border-color .3s}
+.proof:hover{transform:translateY(-4px);border-color:rgba(0,194,255,.5)}
+.proof b{display:block;font-family:"Space Grotesk",sans-serif;font-size:16px;letter-spacing:-.01em;margin-bottom:4px}
+.proof span{color:#98a2a8;font-size:12.5px;line-height:1.45;display:block}
+.proof .live{color:#00ffb0;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:980px){.proof-strip{grid-template-columns:repeat(2,1fr)}.proof:last-child{grid-column:span 2}}
+@media(max-width:520px){.proof-strip{grid-template-columns:1fr 1fr}.proof{padding:13px}.proof b{font-size:14px}}
+.projects.lead .card{padding:34px}
+.projects.lead .card h3{font-size:clamp(30px,4vw,40px)}
+.experiments-head{display:flex;align-items:baseline;gap:14px;margin:38px 0 16px;flex-wrap:wrap}
+.experiments-head h3{font-family:"Space Grotesk",sans-serif;font-size:22px;letter-spacing:-.02em}
+.experiments-head p{color:#8f999f;font-size:14px}
+.projects.experiments .card{padding:22px;background:rgba(255,255,255,.025)}
+.projects.experiments .card h3{font-size:21px}
+.projects.experiments .card p{font-size:14px}
+#greeting{padding-top:46px}
+#greeting h2{font-size:clamp(26px,4vw,38px);margin-bottom:18px}
+#greeting .greet{padding:clamp(20px,4vw,32px)}
+
+/* ===== near-perfect fixes v6 ===== */
+:focus-visible{outline:2px solid #00c2ff;outline-offset:3px;border-radius:6px}
+.availability{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px;position:relative;color:#d7dde0;font-size:14.5px}
+.availability .dot{flex:none}
+.availability strong{color:#fff}
+.social-proof{margin-top:22px;border-left:3px solid #f5a623;background:rgba(245,166,35,.06);border-radius:0 14px 14px 0;padding:16px 20px;position:relative}
+.social-proof blockquote{font-family:"Space Grotesk",sans-serif;font-size:clamp(17px,2.6vw,21px);letter-spacing:-.01em;color:#fff;line-height:1.45}
+.social-proof figcaption{color:#98a2a8;font-size:13px;margin-top:8px;line-height:1.55}
+details.case{margin-top:18px;border-top:1px solid rgba(255,255,255,.10);padding-top:14px}
+details.case summary{cursor:pointer;font-weight:600;font-size:14px;color:#aee7ff;list-style:none;display:flex;align-items:center;gap:8px}
+details.case summary::-webkit-details-marker{display:none}
+details.case summary::after{content:"+";font-family:"JetBrains Mono",monospace;color:#f5a623;transition:transform .3s}
+details.case[open] summary::after{transform:rotate(45deg)}
+details.case summary:hover{color:#fff}
+.case-body{margin-top:14px;display:grid;gap:12px}
+.case-body div{border-left:2px solid rgba(0,194,255,.35);padding-left:14px}
+.case-body h4{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#ffd28a;margin-bottom:4px}
+.case-body p{font-size:14px}
+.contact .availability{margin-top:0;margin-bottom:18px}
+</style>
 </head>
-<body>
-<header>
-  <a class="logo" href="#top">⚡ AYOMIKUN EMMANUEL</a>
-  <nav>
-    <a href="#about">☆ About</a>
-    <a href="#stack">▦ Stack</a>
-    <a href="#work">◆ Work</a>
-    <a href="#greeting">∑ Greeting</a>
-    <a href="archive.html">▤ 2026 Archive</a>
-  </nav>
-  <div class="head-actions">
-    <a class="social in" href="https://www.linkedin.com/in/ayomikun-emmanuel/" aria-label="LinkedIn">in</a>
-    <a class="social gh" href="https://github.com/Ayomikun-acad" aria-label="GitHub">GH</a>
-    <a class="btn small gold" href="#contact">Contact</a>
-  </div>
-</header>
-
+<body><div class="glow-sweep" aria-hidden="true"></div>
+<header><nav>
+<a class="active" href="#top">Home</a><a href="#about">About me</a><a href="#work">Projects</a><a href="#contact">Contact</a><a href="#greeting">∑ Greeting</a>
+</nav></header>
 <main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <span class="doodle d1">∑</span><span class="doodle d2">π</span><span class="doodle d3">Ω</span><span class="doodle d4">∫</span><span class="doodle d5">⚡</span>
-    <div class="pills">
-      <span class="pill mint tilt-l">EEE UNDERGRADUATE · OAU</span>
-      <span class="pill gold tilt-r">BASED IN NIGERIA</span>
-    </div>
-    <p class="hand">my name is</p>
-    <h1 class="name">OLUGBODI<br />AYOMIKUN EMMANUEL</h1>
-    <p class="status"><span class="dot"></span> OPEN TO INTERNSHIPS &amp; BUILDS</p>
-    <p class="headline">I wire ideas into <mark>working circuits</mark> — embedded systems,
-      power electronics, and code with a little mathematics in it. ∑</p>
-    <div class="ctas">
-      <a class="btn gold" href="#work">See works</a>
-      <a class="btn white" href="#about">About me</a>
-      <a class="btn blue" href="#greeting">∑ Greeting</a>
-    </div>
+<div class="hero">
+<div class="symbols"><span>∑</span><span>π</span><span>Ω</span><span>∫</span></div>
+<div class="folder-wrap"><div class="folder-tab"></div>
+<div class="folder" id="hero-folder"><span class="pulse" aria-hidden="true"></span><span class="node" style="top:34%;left:62%"></span>
+<div class="folder-inner">
+<div class="folder-copy">
+<p class="portfolio-label">Portfolio · 2027</p>
+<p class="role">Electrical &amp; Electronics Engineering · OAU &nbsp;|&nbsp; Embedded Systems &nbsp;|&nbsp; <b>Building Waynext</b></p>
+<h1>Olugbodi <span class="surname">Ayomikun Emmanuel</span></h1>
+<p class="hero-sub">I wire ideas into working circuits: <strong>embedded systems, power electronics, and code</strong> with a little mathematics in it. ∑</p>
+<div class="ctas"><a class="btn primary" href="#work">See projects</a><a class="btn" href="Ayomikun-Emmanuel-CV.pdf" download>Download CV ↓</a><a class="btn signal" href="https://waynext-ng.vercel.app">Waynext ↗</a></div>
+<p class="availability"><span class="dot" aria-hidden="true"></span><span><strong>Open to electrical / embedded systems internships</strong> — Ife, Lagos, or remote</span></p>
+</div>
+<figure class="hero-photo"><img src="ayomikun-casual.jpg" alt="Olugbodi Ayomikun Emmanuel in a blue patterned shirt and sunglasses, arms crossed"/><figcaption><b>Olugbodi Ayomikun Emmanuel</b><span>EEE @ OAU · Building Waynext</span></figcaption></figure>
+</div>
+<div class="hero-meta"><span class="name">Olugbodi Ayomikun Emmanuel</span><span class="status"><span class="dot"></span> Open to electrical / embedded internships</span><span class="year">2027 = 45² + 2</span></div>
+</div></div><div class="marquee" aria-hidden="true"><div class="marquee-track"><span>EMBEDDED SYSTEMS <b>∑</b> POWER ELECTRONICS <i>◆</i> BUILDING WAYNEXT <b>π</b> CIRCUIT DESIGN <i>◆</i> IOT <b>Ω</b> PYTHON <i>◆</i> MATHEMATICS <b>∫</b> OPEN TO INTERNSHIPS <i>◆</i>&nbsp;</span><span>EMBEDDED SYSTEMS <b>∑</b> POWER ELECTRONICS <i>◆</i> BUILDING WAYNEXT <b>π</b> CIRCUIT DESIGN <i>◆</i> IOT <b>Ω</b> PYTHON <i>◆</i> MATHEMATICS <b>∫</b> OPEN TO INTERNSHIPS <i>◆</i>&nbsp;</span></div></div>
+</div>
+<div class="proof-strip" aria-label="Proof points">
+<div class="proof"><span class="live">● Live product</span><b>Waynext</b><span>Direction maps for Nigerian students — three doors, online now.</span></div>
+<div class="proof"><span class="live">● Live demo</span><b>AgroMap</b><span>Farmer price maps — early demo, sample data labelled.</span></div>
+<div class="proof"><span class="live">OAU · Ife</span><b>EEE Undergraduate</b><span>B.Eng Electrical &amp; Electronics Engineering, 2025–2031.</span></div>
+<div class="proof"><span class="live">Communities</span><b>Devpost · MLH · GitHub</b><span>Active in hackathon and developer communities.</span></div>
+<div class="proof"><span class="live">● Available</span><b>Open to internships</b><span>Electrical, embedded systems and electronics roles.</span></div>
+</div>
+<figure class="social-proof reveal">
+<blockquote>“It’s nice.”</blockquote>
+<figcaption>— the first people I showed Waynext to, on 30 December 2026. So I finished all three doors that same day.</figcaption>
+</figure>
 
-    <figure class="polaroid">
-      <span class="tape"></span>
-      <img src="ayomikun.jpg" alt="Olugbodi Ayomikun Emmanuel in a blue suit" />
-      <figcaption>the engineer, presumably</figcaption>
-    </figure>
-    <div class="sticky note-a">building circuits, code & maps for students ⚡</div>
-    <div class="sticky note-b mint-note">2027 = 45² + 2<br />derived, never declared.</div>
-  </section>
+<section id="about"><p class="kicker">01 · About me</p><h2>The engineer,<br/>off the bench too.</h2>
+<div class="about-grid">
+<figure class="polaroid"><img src="ayomikun.jpg" alt="Olugbodi Ayomikun Emmanuel in a blue checked suit, white shirt and navy tie"/><figcaption>the engineer, on-duty ∑</figcaption></figure>
+<div><p class="bio">I’m an Electrical &amp; Electronics Engineering undergraduate at <strong>Obafemi Awolowo University</strong>, in Ife, Osun State. I build at the intersection of circuits and code, and show up in hackathon communities — Devpost, Major League Hacking, GitHub.</p>
+<p class="bio">Off the bench, I’m the guy in the sunglasses: curious, building in public, and convinced every student deserves a map.</p>
+<div class="ledger">
+<div class="row"><div><strong>B.Eng Electrical &amp; Electronics Engineering</strong> — OAU<small>Ife, Osun State</small></div><span class="badge">2025 — 2031</span></div>
+<div class="row"><div><strong>IEEE OAU Student Branch</strong> — SPAC<small>Student professional awareness conference — completed</small></div><span class="badge">ENDED · 2024</span></div>
+</div></div></div></section>
 
-  <div class="marquee" aria-hidden="true"><div class="marquee-track">
-    <span>EMBEDDED SYSTEMS ✦ POWER ELECTRONICS ✦ CIRCUIT DESIGN ✦ PCB LAYOUT ✦ IOT ✦ PYTHON ✦ MATLAB ✦ SIGNAL PROCESSING ✦ AUTOMATION ✦&nbsp;</span>
-    <span>EMBEDDED SYSTEMS ✦ POWER ELECTRONICS ✦ CIRCUIT DESIGN ✦ PCB LAYOUT ✦ IOT ✦ PYTHON ✦ MATLAB ✦ SIGNAL PROCESSING ✦ AUTOMATION ✦&nbsp;</span>
-  </div></div>
+<section id="stack"><p class="kicker">02 · Toolbox</p><h2>Tech stack</h2>
+<div class="chips"><span class="chip">Arduino</span><span class="chip">STM32</span><span class="chip">Raspberry Pi</span><span class="chip">KiCad</span><span class="chip">Power Electronics</span><span class="chip">IoT</span><span class="chip">Python</span><span class="chip">MATLAB</span><span class="chip">PLC / Automation</span><span class="chip">HTML · CSS · JS</span><span class="chip">Blender 3D</span></div></section>
 
-  <!-- ABOUT -->
-  <section id="about" class="section reveal">
-    <p class="hand kicker">about me</p>
-    <div class="about-grid">
-      <div class="about-text">
-        <p class="bio">I'm an Electrical &amp; Electronics Engineering undergraduate at
-          <strong>Obafemi Awolowo University</strong>. I build at the intersection of circuits
-          and code, and show up in hackathon communities — Devpost, Major League
-          Hacking, GitHub.</p>
-        <p class="bio">Off the bench, I'm the guy in the sunglasses: curious, building
-          in public, and convinced every student deserves a map.</p>
-      </div>
-      <figure class="about-polaroid">
-        <img src="ayomikun-casual.jpg" alt="Ayomikun in a blue patterned shirt and sunglasses, arms crossed" loading="lazy" />
-        <figcaption>the builder, off-duty 😎</figcaption>
-      </figure>
-    </div>
-    <div class="tape-row">
-      <span class="tape-label gold-bg">Hardware</span>
-      <span class="tape-label mint-bg">Software</span>
-      <span class="tape-label pink-bg">Security</span>
-    </div>
-    <div class="ledger">
-      <span class="tape-label blue-bg ledger-tape">Experience &amp; education</span>
-      <div class="row"><div><strong>B.Eng Electrical &amp; Electronics Engineering</strong> — OAU
-        <span class="hand-sub">Ife, Osun State</span></div>
-        <span class="badge">2025 — 2031</span></div>
-      <div class="row"><div><strong>IEEE OAU Student Branch</strong> — SPAC
-        <span class="hand-sub">student professional awareness conference — completed</span></div>
-        <span class="badge done">ENDED · 2024</span></div>
-    </div>
-  </section>
+<section id="work"><p class="kicker">03 · Selected builds</p><h2>Projects</h2>
+<div class="projects lead">
+<article class="card"><p class="num">PROJECT 01 · PRODUCT · LIVE</p><h3>Waynext 🧭</h3><p>Direction maps for Nigerian students. Three doors — secondary school, university, graduate — each answering: where are you, where could you go, what’s the next step?</p><p class="tags">HTML · CSS · VANILLA JS · VERCEL</p>
+<details class="case"><summary>Case study — problem, build, next</summary>
+<div class="case-body">
+<div><h4>Problem</h4><p>Secondary-school students choose subjects blind, fresh undergraduates feel lost, and graduates ask “what next?” — plenty of internet, no map.</p></div>
+<div><h4>What I built</h4><p>One product, three doors, all live. A few questions per door generate a direction map — subjects, skills, resources and one clear next step — using rule-based roadmaps in vanilla JavaScript, light enough for cheap phones and slow data.</p></div>
+<div><h4>What’s next</h4><p>Real student feedback: put it in front of more students at each stage, listen to where the roadmaps miss, and sharpen them.</p></div>
+</div></details>
+<a class="link" href="https://waynext-ng.vercel.app" style="display:inline-block;margin-top:18px">Find your next way ↗</a></article>
+<article class="card"><p class="num">PROJECT 02 · AGRICULTURE · PRICE MAPS</p><h3>AgroMap 🌾</h3><p>Know your price before you sell. Market price maps so Nigerian farmers stop selling blind to middlemen. Early demo with clearly labelled sample data.</p><p class="tags">HTML · CSS · VANILLA JS · VERCEL</p>
+<details class="case"><summary>Case study — problem, build, next</summary>
+<div class="case-body">
+<div><h4>Problem</h4><p>Many farmers sell without knowing the going market price, so middlemen set the terms and the farmer loses money on every harvest.</p></div>
+<div><h4>What I built</h4><p>An early demo of market price maps: pick a crop, compare prices across markets, and see the cost of selling blind. The prices shown are clearly labelled sample data — not a real price service yet.</p></div>
+<div><h4>What’s next</h4><p>Real market reporters supplying live prices, then WhatsApp/SMS access so farmers without smartphones can check before they sell.</p></div>
+</div></details>
+<a class="link" href="https://agromap-ng.vercel.app" style="display:inline-block;margin-top:18px">Check prices ↗</a></article>
+</div>
+<div class="experiments-head"><h3>Experiments ∑</h3><p>Smaller builds where mathematics does the talking.</p></div>
+<div class="projects experiments">
+<article class="card"><p class="num">EXPERIMENT · MATHEMATICS · PYTHON</p><h3>Manuel ∑</h3><p>A Happy New Year greeting written entirely in mathematical symbols. Blessings add up, successes multiply, joy integrates.</p><p class="tags">PYTHON · ∑ ∏ ∫ √ Δ θ λ π ∞</p><a class="link" href="https://github.com/Ayomikun-acad/Manuel">View on GitHub ↗</a></article>
+<article class="card"><p class="num">EXPERIMENT · MATHEMATICS · LIVE</p><h3>∑ Countdown to 2027</h3><p>The limit as time approaches midnight: lim 2026 = 2027 = 45² + 2. A mathematical New Year countdown — confetti included at zero.</p><p class="tags">HTML · CSS · VANILLA JS</p><a class="link" href="countdown.html">Watch the limit ↗</a></article>
+</div></section>
 
-  <!-- STACK -->
-  <section id="stack" class="section reveal">
-    <p class="hand kicker">the toolbox</p>
-    <h2>Tech Stack</h2>
-    <div class="stack-grid">
-      <div class="chip">🔲 Arduino</div><div class="chip">🧠 STM32</div>
-      <div class="chip">🍓 Raspberry Pi</div><div class="chip">🟩 KiCad</div>
-      <div class="chip">🔌 Power Electronics</div><div class="chip">📡 IoT</div>
-      <div class="chip">🐍 Python</div><div class="chip">📐 MATLAB</div>
-      <div class="chip">🛡️ Security-minded</div><div class="chip">⚙️ PLC / Automation</div>
-      <div class="chip">🌐 HTML · CSS · JS</div><div class="chip">🎲 Blender 3D</div>
-    </div>
-  </section>
+<section id="contact"><p class="kicker">04 · Contact</p><h2>Let’s build something.</h2>
+<div class="contact"><p class="availability"><span class="dot" aria-hidden="true"></span><span><strong>Open to electrical / embedded systems internships</strong> — Ife, Lagos, or remote.</span></p>
+<p>Internships, freelance projects, consultancy, collaboration — my inbox is open.</p>
+<div class="contact-links">
+<a class="btn primary" href="mailto:ayomikune424@gmail.com">ayomikune424@gmail.com</a>
+<a class="btn" href="tel:+2349064754923">+234 906 475 4923</a>
+<a class="btn signal" href="https://wa.me/2349064754923?text=Hello%20Ayomikun%2C%20I%20found%20your%20portfolio" target="_blank" rel="noopener">💬 WhatsApp me</a>
+<a class="btn" href="https://www.linkedin.com/in/ayomikun-emmanuel/">LinkedIn ↗</a>
+<a class="btn" href="https://github.com/Ayomikun-acad">GitHub ↗</a>
+<a class="btn" href="Ayomikun-Emmanuel-CV.pdf" download>Download CV ↓</a>
+</div></div></section>
+<section id="greeting"><p class="kicker">05 · Party trick</p><h2>∑ Say it with symbols</h2>
+<div class="greet"><p>A natural greeting, written my way — plain words, mathematical wishes. Enter a name.</p>
+<form id="greet-form"><input id="greet-name" type="text" placeholder="Who is this for?" maxlength="40" autocomplete="off"/><button class="btn primary" type="submit">Generate ∑</button></form>
+<pre id="greet-output" aria-live="polite"></pre></div></section>
 
-  <!-- WORK -->
-  <section id="work" class="section reveal">
-    <p class="hand kicker">featured works</p>
-    <h2>Selected Builds</h2>
-
-    <article class="panel mint-panel">
-      <span class="tab">PROJECT 01</span>
-      <p class="mono-line">PRODUCT · 2026 · LIVE</p>
-      <h3><a href="https://waynext-ng.vercel.app" style="color:inherit;text-decoration:none">Waynext 🧭</a></h3>
-      <p>Direction maps for Nigerian students. Three doors — secondary school,
-        university, graduate — each answering: where are you, where could you go,
-        what's the next step?</p>
-      <p class="tags">HTML · CSS · Vanilla JS · Vercel</p>
-      <a class="btn white" href="https://waynext-ng.vercel.app">Find your next way ↗</a>
-    </article>
-
-    <article class="panel gold-panel">
-      <span class="tab">PROJECT 02</span>
-      <p class="mono-line">MATHEMATICS · PYTHON</p>
-      <h3>Manuel ∑</h3>
-      <p>A Happy New Year greeting written entirely in mathematical symbols.
-        Blessings add up, successes multiply, joy integrates.</p>
-      <p class="tags">Python · ∑ ∏ ∫ √ Δ θ λ π ∞</p>
-      <a class="btn white" href="https://github.com/Ayomikun-acad/Manuel">View on GitHub ↗</a>
-    </article>
-
-
-    <article class="panel pink-panel">
-      <span class="tab">PROJECT 03</span>
-      <p class="mono-line">MATHEMATICS · LIVE COUNTDOWN</p>
-      <h3>∑ Countdown to 2027</h3>
-      <p>The limit as time approaches midnight: lim 2026 = 2027 = 45² + 2.
-        A mathematical New Year countdown — confetti included at zero.</p>
-      <p class="tags">HTML · CSS · Vanilla JS</p>
-      <a class="btn white" href="countdown.html">Watch the limit ↗</a>
-    </article>
-
-    <article class="panel navy-panel">
-      <span class="tab">PROJECT 04</span>
-      <p class="mono-line">AGRICULTURE · PRICE MAPS</p>
-      <h3>AgroMap 🌾</h3>
-      <p>Know your price before you sell. Market price maps so Nigerian
-        farmers stop selling blind to middlemen.</p>
-      <p class="tags">HTML · CSS · Vanilla JS · Vercel</p>
-      <a class="btn white" href="https://agromap-ng.vercel.app">Check prices ↗</a>
-    </article>
-
-  </section>
-
-  <!-- GREETING -->
-  <section id="greeting" class="section reveal">
-    <p class="hand kicker">party trick</p>
-    <h2>∑ Say It With Symbols</h2>
-    <p class="bio">A natural greeting, written my way — plain words, mathematical wishes. Enter a name.</p>
-    <form id="greet-form">
-      <input id="greet-name" type="text" placeholder="Who is this for?" maxlength="40" autocomplete="off" />
-      <button class="btn gold" type="submit">Generate ∑</button>
-    </form>
-    <pre id="greet-output" aria-live="polite"></pre>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section reveal">
-    <div class="contact-panel">
-      <span class="tape"></span>
-      <p class="hand kicker dark">drop a line</p>
-      <h2>Let's build something.</h2>
-      <p>Internships, freelance projects, consultancy, collaboration —
-        my inbox is open.</p>
-      <p class="contact-links">
-        <a class="btn white" href="mailto:ayomikune424@gmail.com">ayomikune424@gmail.com</a>
-        <a class="btn white" href="tel:+2349064754923">+234 906 475 4923</a>
-        <a class="btn" href="https://wa.me/2349064754923?text=Hello%20Ayomikun%2C%20I%20found%20your%20portfolio" target="_blank" rel="noopener">💬 WhatsApp me</a>
-        <a class="btn white" href="https://www.linkedin.com/in/ayomikun-emmanuel/">LinkedIn ↗</a>
-        <a class="btn white" href="https://github.com/Ayomikun-acad">GitHub ↗</a>
-      </p>
-    </div>
-  </section>
 </main>
+<footer><span>OLUGBODI AYOMIKUN EMMANUEL</span><span>© 2027 · IFE, OSUN STATE</span><span>lim (worries) → 0</span></footer>
+<script>
+const WISHES=[["∑","may good things add up for you, term by term"],["∏","may your efforts multiply"],["∫","may peace be part of every day, not just the good ones"],["√","may every problem show you its root"],["Δ","may change always move you forward"],["θ","may you find the right angle on whatever you're facing"],["λ","may your wavelength attract good people"],["π","may your joy be a little irrational"],["∞","and may the good parts last"]];
+const OPENERS=["Hello","Hey","Hi there","Warm greetings","Good to see you"];
+document.getElementById("greet-form").addEventListener("submit",e=>{e.preventDefault();
+const name=document.getElementById("greet-name").value.trim()||"friend";
+const border="∑ ∏ ∫ √ Δ θ λ π ∞ ".repeat(3).trim();
+document.getElementById("greet-output").textContent=[border,"",`   ${OPENERS[name.length%OPENERS.length]}, ${name}! 👋`,"","   Just wanted to say hello — and wish you well,","   the mathematical way:","",...WISHES.map(([s,w])=>`   ${s}  ${w}.`),"","   Take care, and keep going. You're doing better","   than you think. ✨","","   — Olugbodi Ayomikun Emmanuel","",border].join("\n");});
 
-<footer>
-  <span>⚡ AYOMIKUN EMMANUEL</span>
-  <span class="mono-line">© 2027 OLUGBODI AYOMIKUN EMMANUEL · IFE, NIGERIA</span>
-  <span class="hand">lim (worries) → 0</span>
-</footer>
-
-<script src="script.js"></script>
-</body>
-</html>
+// spice: scroll reveal, folder tilt, nav active state
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('section,.card,.polaroid,.greet,.contact,.proof,.social-proof').forEach(el=>el.classList.add('reveal'));
+if(reduceMotion||!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));}
+else{const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){e.target.style.transitionDelay=(e.target.classList.contains('card')?(i%2)*90:0)+'ms';e.target.classList.add('visible');io.unobserve(e.target);}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));}
+const folder=document.getElementById('hero-folder');
+if(folder&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduceMotion){
+ folder.addEventListener('pointermove',e=>{const r=folder.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;folder.style.transform=`rotateY(${x*7}deg) rotateX(${-y*6}deg) translateY(-4px)`;});
+ folder.addEventListener('pointerleave',()=>folder.style.transform='');
+}
+const navLinks=[...document.querySelectorAll('nav a')];
+const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+if('IntersectionObserver' in window){const no=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-38% 0px -55% 0px'});sections.forEach(s=>no.observe(s));}
+</script>
+</body></html>
